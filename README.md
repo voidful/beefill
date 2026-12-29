@@ -1,6 +1,6 @@
 # BeeFill 必填 · 問卷研究工具箱
 
-[開啟研究工具箱](https://voidful.github.io/beefill/) ｜ [校園研究互助](https://beefill.app/) ｜ [AI 串接說明](https://beefill.app/ai)
+[開啟研究工具箱](https://eric-lam.com/beefill/) ｜ [校園研究互助](https://beefill.app/) ｜ [AI 串接說明](https://beefill.app/ai)
 
 給台灣大專生的免費研究教材與瀏覽器工具。分析 CSV、TSV、XLSX，檢查題目，估算回收和所需訪客數，準備給 AI 的提示詞。統計結果只供研究者核對，範例為模擬資料。
 
